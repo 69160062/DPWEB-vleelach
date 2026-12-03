@@ -1,0 +1,4 @@
+body { min-height: 100vh; background-color: #f1f5f9; font-family: sans-serif; display: flex; justify-content: center; padding: 2rem; }
+.app { width: 100%; max-width: 460px; background: #fff; padding: 1.5rem; border-radius: 12px; }
+#new-btn { padding: 0.5rem 1rem; font-size: 1rem; cursor: pointer; margin-bottom: 1rem; }
+#ft_list > div { padding: 0.7rem 1rem; border: 1px solid #cbd5e1; border-radius: 8px; margin-bottom: 0.5rem; cursor: pointer; }
