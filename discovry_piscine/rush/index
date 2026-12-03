@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sound of the World - สำรวจเครื่องดนตรีทั่วโลก</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a href="#home" class="logo">Sound of the World</a>
+    <button id="menu-btn" aria-label="เปิดเมนู" aria-expanded="false">☰</button>
+    <ul id="nav-links">
+      <li><a href="#home">หน้าแรก</a></li>
+      <li><a href="#history">ประวัติ</a></li>
+      <li><a href="#families">ตระกูล</a></li>
+      <li><a href="#explore">สำรวจ</a></li>
+      <li><a href="#about">ผู้จัดทำ</a></li>
+      <li><button id="theme-btn" aria-label="สลับโหมดมืด/สว่าง">🌙</button></li>
+    </ul>
+  </nav>
+
+  <header id="home" class="hero">
+    <div class="bars" aria-hidden="true"></div>
+    <h1>Sound of the World</h1>
+    <p>เครื่องดนตรี 10 ชิ้นจากไทยและทั่วโลก กดฟังเสียงได้ทันที</p>
+    <a href="#explore" class="btn">ไปฟังเสียง</a>
+  </header>
+
+  <section id="history">
+    <h2>เครื่องดนตรีเริ่มต้นจากไหน</h2>
+    <div class="two-col">
+      <div>
+        <p>มนุษย์เริ่มทำเสียงจากสิ่งรอบตัวตั้งแต่ยุคหินเก่า ขลุ่ยกระดูกที่เก่าแก่ที่สุดที่พบมีอายุหลายหมื่นปี ต่อมาผู้คนเริ่มขึงเส้นเอ็นบนโครงไม้จนเกิดเครื่องสายยุคแรก และใช้หนังสัตว์ขึงบนไม้กลวงทำเป็นกลอง</p>
+        <p>เมื่อการค้าและการเดินทางเติบโต เครื่องดนตรีก็เดินทางไปกับผู้คน ซอและพิณในเอเชียมีรากร่วมกับเครื่องสายของเปอร์เซียและอินเดีย ส่วนเปียโนพัฒนาในยุโรปเมื่อราว ค.ศ. 1700</p>
+      </div>
+      <img src="images/hero.svg" alt="ภาพคลื่นเสียงและบรรทัดโน้ตดนตรี">
+    </div>
+  </section>
+
+  <section id="families">
+    <h2>เสียงเกิดขึ้นได้ 4 แบบ</h2>
+    <div class="family-grid">
+      <article><h3>เครื่องสาย</h3><p>เสียงมาจากสายที่สั่น ด้วยการดีด สี หรือตี เช่น กีตาร์ ซอด้วง พิณ</p></article>
+      <article><h3>เครื่องเป่า</h3><p>เสียงมาจากลมที่สั่นอยู่ในท่อหรือลิ้น เช่น ขลุ่ย แคน แซกโซโฟน</p></article>
+      <article><h3>เครื่องตี</h3><p>เสียงมาจากการตีหรือเคาะวัตถุ เช่น ระนาดเอก กลองยาว ฉิ่ง</p></article>
+      <article><h3>เครื่องคีย์บอร์ด</h3><p>กดแป้นเพื่อให้ค้อนตีสายหรือสร้างเสียง เช่น เปียโน</p></article>
+    </div>
+  </section>
+
+  <section id="explore">
+    <h2>สำรวจและฟังเสียง</h2>
+    <p class="hint">เสียงในหน้านี้สร้างจากโค้ด (Web Audio API) เป็นเสียงจำลองโทนของแต่ละเครื่องดนตรี</p>
+    <div class="filters" role="group" aria-label="กรองตามตระกูล">
+      <button class="filter-btn active" data-family="all">ทั้งหมด</button>
+      <button class="filter-btn" data-family="thai">เครื่องดนตรีไทย</button>
+      <button class="filter-btn" data-family="string">เครื่องสาย</button>
+      <button class="filter-btn" data-family="wind">เครื่องเป่า</button>
+      <button class="filter-btn" data-family="percussion">เครื่องตี</button>
+      <button class="filter-btn" data-family="keyboard">คีย์บอร์ด</button>
+    </div>
+    <div id="card-container" class="card-grid"></div>
+  </section>
+
+  <section id="about">
+    <h2>ผู้จัดทำ</h2>
+    <p>โปรเจกต์ Rush ของ 42 Bangkok จัดทำโดย <strong>ชื่อสมาชิก A</strong> (HTML, CSS) และ <strong>ชื่อสมาชิก B</strong> (JavaScript, เนื้อหา)</p>
+    <p>ภาพประกอบเป็นไฟล์ SVG ที่ทีมทำขึ้นเอง และเสียงทั้งหมดสร้างด้วย Web Audio API จึงไม่มีปัญหาลิขสิทธิ์</p>
+  </section>
+
+  <footer><p>Sound of the World · Discovery Piscine Rush</p></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
