@@ -64,8 +64,7 @@
 
   <section id="about">
     <h2>ผู้จัดทำ</h2>
-    <p>โปรเจกต์ Rush ของ 42 Bangkok จัดทำโดย <strong>ชื่อสมาชิก A</strong> (HTML, CSS) และ <strong>ชื่อสมาชิก B</strong> (JavaScript, เนื้อหา)</p>
-    <p>ภาพประกอบเป็นไฟล์ SVG ที่ทีมทำขึ้นเอง และเสียงทั้งหมดสร้างด้วย Web Audio API จึงไม่มีปัญหาลิขสิทธิ์</p>
+    <p>โปรเจกต์ Rush ของ 42 Bangkok จัดทำโดย <strong>NATANON CHAROENSOM</strong>  และ <strong>VACHIRA LEELACHINAVES
   </section>
 
   <footer><p>Sound of the World · Discovery Piscine Rush</p></footer>
