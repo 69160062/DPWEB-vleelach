@@ -1,1 +1,65 @@
 
+:root{--bg:#f2f4f1;--card:#fff;--text:#14232b;--muted:#5a6b73;--ink:#14303a;--accent:#e8b04a;--teal:#1f7a78;--line:#d5dcd8}
+body.dark{--bg:#0e1a20;--card:#17262e;--text:#e9efec;--muted:#9fb1b8;--line:#2a3d46;--teal:#4fb5b1}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans Thai","Sarabun","Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.8;transition:background .3s,color .3s}
+h1,h2,h3,.logo{font-family:"Noto Serif Thai",Georgia,serif;line-height:1.3}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+.navbar{position:sticky;top:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:.7rem 2rem;background:var(--ink)}
+.navbar a{color:#fff;text-decoration:none}
+.logo{font-weight:700;font-size:1.15rem;color:var(--accent)!important}
+#nav-links{display:flex;gap:1.5rem;list-style:none;align-items:center}
+#nav-links a:hover{color:var(--accent)}
+#menu-btn{display:none;background:none;border:0;color:#fff;font-size:1.6rem;cursor:pointer}
+#theme-btn{background:none;border:1px solid #ffffff55;border-radius:50%;width:2.2rem;height:2.2rem;cursor:pointer;font-size:1rem}
+
+.hero{min-height:82vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:2rem;color:#fff;background:var(--ink)}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem);margin:1rem 0 .5rem}
+.hero p{max-width:34rem;opacity:.9}
+.btn{margin-top:1.6rem;padding:.7rem 1.8rem;background:var(--accent);color:#14232b;border-radius:4px;text-decoration:none;font-weight:700}
+.btn:hover{background:#f5c46a}
+.bars{display:flex;align-items:center;gap:5px;height:110px}
+.bars span{width:7px;height:14px;background:var(--accent);border-radius:4px}
+body.playing .bars span{animation:bounce .8s ease-in-out infinite alternate}
+@keyframes bounce{from{height:12px}to{height:100px}}
+
+section{padding:4.5rem 2rem;max-width:1100px;margin:0 auto;scroll-margin-top:60px}
+section h2{margin-bottom:1.6rem;font-size:1.9rem}
+section p{margin-bottom:1rem;max-width:62ch}
+.hint{color:var(--muted);font-size:.95rem}
+.two-col{display:grid;grid-template-columns:1.2fr 1fr;gap:2.5rem;align-items:center}
+.two-col img{width:100%;border-radius:6px}
+.family-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+.family-grid article{padding:1.2rem 0 0;border-top:3px solid var(--teal)}
+.family-grid h3{margin-bottom:.4rem}
+
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0 2rem}
+.filter-btn{padding:.45rem 1.1rem;border:2px solid var(--teal);background:transparent;color:var(--teal);border-radius:4px;cursor:pointer;font:inherit}
+.filter-btn.active,.filter-btn:hover{background:var(--teal);color:#fff}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.4rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.card img{display:block;width:100%;height:150px;object-fit:cover}
+.card-body{padding:1rem}
+.card-body h3{margin-bottom:.1rem}
+.origin{font-size:.85rem;color:var(--muted);margin-bottom:.5rem!important}
+.play-btn{margin-top:.5rem;padding:.45rem 1.1rem;border:0;background:var(--ink);color:#fff;border-radius:4px;cursor:pointer;font:inherit}
+.play-btn.playing{background:#b3402e}
+body.dark .play-btn{background:var(--accent);color:#14232b}
+body.dark .play-btn.playing{background:#e2705c;color:#fff}
+
+footer{text-align:center;padding:1.5rem;background:var(--ink);color:#fff}
+
+@media (max-width:768px){
+  .navbar{padding:.7rem 1rem}
+  .two-col{grid-template-columns:1fr}
+  .family-grid{grid-template-columns:1fr 1fr}
+  #menu-btn{display:block}
+  #nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--ink);align-items:stretch}
+  #nav-links.open{display:flex}
+  #nav-links li{padding:.8rem 1.5rem;border-top:1px solid #ffffff22}
+  section{padding:3rem 1.2rem}
+}
+@media (max-width:480px){.family-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}body.playing .bars span{animation:none;height:50px}}
